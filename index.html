@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para ti 🌻</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle, #020617, #000);
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* MENSAJE */
+.mensaje {
+    position: absolute;
+    top: 30px;
+    width: 100%;
+    text-align: center;
+    color: #e9d5ff;
+    font-size: 18px;
+    padding: 0 25px;
+    line-height: 1.6;
+}
+
+/* BOTÓN */
+.boton {
+    position: absolute;
+    top: 140px;
+    width: 100%;
+    text-align: center;
+}
+
+button {
+    background: #c084fc;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+}
+
+/* TALLO */
+.tallo {
+    width: 6px;
+    height: 0;
+    background: linear-gradient(to top, #14532d, #22c55e);
+    margin: auto;
+    animation: crecer 2s forwards;
+}
+
+/* FLOR */
+.flor {
+    position: relative;
+    width: 70px;
+    height: 70px;
+    margin: auto;
+}
+
+/* PÉTALOS BIEN POSICIONADOS */
+.petalo {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background: #facc15;
+    border-radius: 50%;
+    top: 20px;
+    left: 20px;
+    transform-origin: center;
+    opacity: 0;
+    animation: aparecer 0.5s forwards;
+}
+
+.petalo:nth-child(1) { transform: rotate(0deg) translate(25px); animation-delay: 2s; }
+.petalo:nth-child(2) { transform: rotate(60deg) translate(25px); animation-delay: 2.1s; }
+.petalo:nth-child(3) { transform: rotate(120deg) translate(25px); animation-delay: 2.2s; }
+.petalo:nth-child(4) { transform: rotate(180deg) translate(25px); animation-delay: 2.3s; }
+.petalo:nth-child(5) { transform: rotate(240deg) translate(25px); animation-delay: 2.4s; }
+.petalo:nth-child(6) { transform: rotate(300deg) translate(25px); animation-delay: 2.5s; }
+
+/* CENTRO */
+.centro {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: #78350f;
+    border-radius: 50%;
+    top: 22px;
+    left: 22px;
+    opacity: 0;
+    animation: aparecer 0.5s forwards;
+    animation-delay: 2.6s;
+}
+
+/* HOJAS VISIBLES */
+.hoja {
+    width: 40px;
+    height: 20px;
+    background: #22c55e;
+    border-radius: 20px;
+    position: absolute;
+}
+
+.hoja1 {
+    left: -35px;
+    top: 100px;
+    transform: rotate(-30deg);
+}
+
+.hoja2 {
+    right: -35px;
+    top: 140px;
+    transform: rotate(30deg);
+}
+
+/* ESTRELLAS */
+.estrella {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    background: #facc15;
+    border-radius: 50%;
+    animation: brillar 2s infinite alternate;
+}
+
+/* ANIMACIONES */
+@keyframes crecer {
+    to { height: 200px; }
+}
+
+@keyframes aparecer {
+    to { opacity: 1; }
+}
+
+@keyframes brillar {
+    from { opacity: 0.2; }
+    to { opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="mensaje">
+Oye… sé que estos días no han sido fáciles para ti, pero quiero que sepas algo.<br><br>
+
+Eres una persona muy valiosa, incluso en esos momentos en los que dudas de ti. Todo el esfuerzo que estás haciendo tiene sentido, aunque a veces lo sobrepienses.<br><br>
+
+Sé que te encantan los girasoles… y no quería que te quedaras sin los tuyos 🌻<br><br>
+
+Y aunque todo se sienta pesado a veces, confío en que puedes con esto.<br><br>
+
+Solo quería recordarte eso 💛
+</div>
+
+<div class="boton">
+<button onclick="document.getElementById('musica').play()">
+💛 Reproducir música
+</button>
+</div>
+
+<!-- 🌻 FLORES (AHORA SON 3) -->
+<div class="contenedor">
+
+    <div>
+        <div class="flor">
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="centro"></div>
+        </div>
+        <div class="tallo"></div>
+        <div class="hoja hoja1"></div>
+        <div class="hoja hoja2"></div>
+    </div>
+
+    <div>
+        <div class="flor">
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="centro"></div>
+        </div>
+        <div class="tallo"></div>
+        <div class="hoja hoja1"></div>
+        <div class="hoja hoja2"></div>
+    </div>
+
+    <div>
+        <div class="flor">
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="petalo"></div>
+            <div class="centro"></div>
+        </div>
+        <div class="tallo"></div>
+        <div class="hoja hoja1"></div>
+        <div class="hoja hoja2"></div>
+    </div>
+
+</div>
+
+<!-- ✨ ESTRELLAS -->
+<script>
+for (let i = 0; i < 80; i++) {
+    let star = document.createElement("div");
+    star.className = "estrella";
+    star.style.top = Math.random() * 100 + "%";
+    star.style.left = Math.random() * 100 + "%";
+    document.body.appendChild(star);
+}
+</script>
+
+<!-- 🎵 MÚSICA -->
+<audio id="musica" loop>
+    <source src="cancion.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
